@@ -6,7 +6,8 @@
 
 **实现软件无损跨盘搬家，让多套 ComfyUI 环境一键共享百 GB 模型与工作流。**
 
-<img width="850" height="800" alt="SmartMkLinker 界面预览" src="https://github.com/user-attachments/assets/d32ada91-8429-424d-ac8b-33e63f2435ab" />
+<img width="1275" height="1407" alt="ScreenShot_2026-12-30_235854_500" src="https://github.com/user-attachments/assets/6d522527-aca5-4ff8-a637-ff1b4ade532a" />
+
 
 ---
 
