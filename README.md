@@ -1,10 +1,10 @@
-# 🚀 SmartMkLinker（Windows 目录联接与路径映射工具）
+# 🚀 SmartMkLinker（Windows 目录联接与路径映射工具 MKLink GUI）
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%2011-blue)
 ![Version](https://img.shields.io/badge/Version-v1.28%20Stable-green)
 ![License](https://img.shields.io/badge/Open%20Source-Free-orange)
 
-**告别 C 盘爆红！让软件无损跨盘搬家，让多套 ComfyUI 环境一键共享百 GB 模型与工作流。**
+**实现软件无损跨盘搬家，让多套 ComfyUI 环境一键共享百 GB 模型与工作流。**
 
 <img width="850" height="800" alt="SmartMkLinker 界面预览" src="https://github.com/user-attachments/assets/d32ada91-8429-424d-ac8b-33e63f2435ab" />
 
